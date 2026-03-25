@@ -1,0 +1,28 @@
+<!-- Task 4 - Bootstrap -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ name }}'s Page</title>
+    {{ bootstrap.load_css() }}
+</head>
+<body>
+    <div class="container mt-4">
+
+        <h1>Hello from {{ name }}!</h1>
+        <p>My favorite acronym is: <strong>{{ acronym }}</strong></p>
+        <p>It stands for: {{ meaning }}</p>
+
+        <div class="text-center">
+            <img src="https://marathon.bungie.org/story/_images/Marathon_Factions_Marathon_Alpha.png"
+                 class="rounded w-50"
+                 alt="Factions">
+        </div>
+
+    </div>
+
+    {{ bootstrap.load_js() }}
+</body>
+</html>
